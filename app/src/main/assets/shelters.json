@@ -1,0 +1,146 @@
+[
+    {
+        "name": "St. Catherine's Home",
+        "location": {
+            "latitude": 19.0213,
+            "longitude": 72.8644
+        },
+        "contact": "02224441584",
+        "type": "NGO"
+    },
+    {
+        "name": "Swadhar",
+        "location": {
+            "latitude": 19.0760,
+            "longitude": 72.8777
+        },
+        "contact": "02225281329",
+        "type": "NGO"
+    },
+    {
+        "name": "Majlis",
+        "location": {
+            "latitude": 19.1197,
+            "longitude": 72.8442
+        },
+        "contact": "02226171382",
+        "type": "NGO"
+    },
+    {
+        "name": "Sneha",
+        "location": {
+            "latitude": 19.1256,
+            "longitude": 72.8358
+        },
+        "contact": "02226615468",
+        "type": "NGO"
+    },
+    {
+        "name": "CORO India",
+        "location": {
+            "latitude": 19.0330,
+            "longitude": 72.8479
+        },
+        "contact": "02224147690",
+        "type": "NGO"
+    },
+    {
+        "name": "Asha Kiran",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02026123351",
+        "type": "Government"
+    },
+    {
+        "name": "Kayakalpa",
+        "location": {
+            "latitude": 18.5167,
+            "longitude": 73.8562
+        },
+        "contact": "02026131460",
+        "type": "Government"
+    },
+    {
+        "name": "Tara Mobile Creches",
+        "location": {
+            "latitude": 18.5314,
+            "longitude": 73.8446
+        },
+        "contact": "02025659 Tara",
+        "type": "NGO"
+    },
+    {
+        "name": "Social Action for Manpower Creation",
+        "location": {
+            "latitude": 18.5282,
+            "longitude": 73.8732
+        },
+        "contact": "02026132711",
+        "type": "NGO"
+    },
+    {
+        "name": "Swa-Roop Wardhinee",
+        "location": {
+            "latitude": 18.5144,
+            "longitude": 73.8430
+        },
+        "contact": "02024470702",
+        "type": "NGO"
+    },
+    {
+        "name": "Pune Mahila Mandal",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02012345678",
+        "type": "Government"
+    },
+    {
+        "name": "Savitribai Phule Mahila Ekatma Samaj Mandal",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02023456789",
+        "type": "Government"
+    },
+    {
+        "name": "Akhil Bhartiya Mahila Parishad",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02034567890",
+        "type": "Government"
+    },
+    {
+        "name": "Pune City Women's Council",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02045678901",
+        "type": "Government"
+    },
+    {
+        "name": "Mahila Seva Mandal",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02056789012",
+        "type": "Government"
+    },
+    {
+        "name": "Stree Aadhar Kendra",
+        "location": {
+            "latitude": 18.5204,
+            "longitude": 73.8567
+        },
+        "contact": "02067890123",
+        "type": "Government"
+    }
+]

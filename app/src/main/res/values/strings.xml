@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">SheSecure</string>
+    <string name="privacy_policy_text">"""
+        **Privacy Policy for SheSecure**\n\n        **Last Updated: 2024-07-30**\n\n        This Privacy Policy explains how SheSecure collects, uses, and protects your information when you use our mobile application.\n\n        **1. Information We Collect**\n\n        *   **Personal Information**: We may collect your name, email address, and phone number when you register for an account.\n        *   **Location Information**: To provide safety features, we need to access your device’s location in real-time. This is only active when you use features that require it, such as sending alerts.\n        *   **Emergency Contacts**: We store the contact information of your trusted contacts to send them alerts in case of an emergency.\n\n        **2. How We Use Your Information**\n\n        *   **To Provide Services**: Your information is used to deliver our safety features, including sending alerts to your emergency contacts with your location.\n        *   **To Improve Our App**: We may use anonymized data to analyze usage patterns and improve our services.\n\n        **3. How We Protect Your Information**\n\n        We are committed to protecting your data. We implement a variety of security measures to maintain the safety of your personal information.\n\n        **4. Sharing Your Information**\n\n        We do not sell, trade, or otherwise transfer your personally identifiable information to outside parties. This does not include trusted third parties who assist us in operating our app, so long as those parties agree to keep this information confidential.\n\n        **5. Your Consent**\n\n        By using our app, you consent to our privacy policy.\n\n        **6. Changes to Our Privacy Policy**\n\n        If we decide to change our privacy policy, we will post those changes on this page.\n\n        **7. Contact Us**\n\n        If you have any questions regarding this privacy policy, you may contact us at [shesecure.app@gmail.com](mailto:shesecure.app@gmail.com).\n
+    """</string>
+    <string-array name="complaint_statuses">
+        <item>Pending</item>
+        <item>In Process</item>
+        <item>Resolved</item>
+        <item>Rejected</item>
+    </string-array>
+</resources>
